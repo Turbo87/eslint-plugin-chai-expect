@@ -28,7 +28,7 @@
     "url": "https://github.com/Turbo87/eslint-plugin-chai-expect"
   },
   "scripts": {
-    "lint": "eslint ./",
+    "lint": "eslint .",
     "test": "npm run lint && npm run unit-test",
     "unit-test": "node --test",
     "coverage": "node --test --experimental-test-coverage"

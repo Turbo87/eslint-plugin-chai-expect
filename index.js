@@ -21,9 +21,8 @@ const plugin = {
     'no-inner-literal': require('./lib/rules/no-inner-literal'),
     'missing-assertion': require('./lib/rules/missing-assertion'),
     'terminating-properties': require('./lib/rules/terminating-properties'),
-    'no-uncalled-method': require('./lib/rules/no-uncalled-method')
+    'no-uncalled-method': require('./lib/rules/no-uncalled-method'),
   },
-  processors: {}
 };
 
 plugin.configs['recommended'] = {
