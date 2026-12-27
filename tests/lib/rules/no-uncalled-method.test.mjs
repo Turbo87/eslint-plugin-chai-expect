@@ -3,7 +3,7 @@
 import rule from '../../../lib/rules/no-uncalled-method.js';
 import { RuleTester } from './rule-tester.mjs';
 
-let ruleTester = new RuleTester();
+const ruleTester = new RuleTester();
 ruleTester.run('no-uncalled-method', rule, {
   valid: [{
     code: `

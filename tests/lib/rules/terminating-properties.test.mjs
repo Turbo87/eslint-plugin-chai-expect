@@ -3,7 +3,7 @@
 import rule from '../../../lib/rules/terminating-properties.js';
 import { RuleTester } from './rule-tester.mjs';
 
-let ruleTester = new RuleTester();
+const ruleTester = new RuleTester();
 ruleTester.run('terminating-properties', rule, {
   valid: [{
     code: `

@@ -7,7 +7,7 @@ import { createRequire } from 'node:module';
 
 const require = createRequire(import.meta.url);
 
-let ruleTester = new RuleTester();
+const ruleTester = new RuleTester();
 ruleTester.run('no-inner-literal', rule, {
   valid: [{
     code: 'new A();'

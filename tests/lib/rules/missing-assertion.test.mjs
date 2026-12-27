@@ -4,7 +4,7 @@ import {ecmaVersion} from './utils.mjs';
 import rule from '../../../lib/rules/missing-assertion.js';
 import { RuleTester } from './rule-tester.mjs';
 
-let ruleTester = new RuleTester();
+const ruleTester = new RuleTester();
 ruleTester.run('missing-assertion', rule, {
   valid: [{
     code: `

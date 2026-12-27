@@ -13,7 +13,7 @@ function suggestions(list) {
   return eslintVersion >= 7 ? { suggestions: list } : {};
 }
 
-let ruleTester = new RuleTester();
+const ruleTester = new RuleTester();
 ruleTester.run('no-inner-compare', rule, {
   valid: [{
     code: 'new A();'
